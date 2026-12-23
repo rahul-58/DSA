@@ -25,6 +25,36 @@
           "minutes": 1
         }
       ]
+    },
+    "0139-word-break": {
+      "frontendId": "139",
+      "title": "Word Break",
+      "slug": "word-break",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Dynamic Programming",
+        "Trie",
+        "Memoization",
+        "Brute-Force Search"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-23_122430_4ms.py",
+          "lang": "python3",
+          "runtime": "4 ms",
+          "memory": "19.3 MB",
+          "runtimeBeats": 47.86,
+          "memoryBeats": 25.8,
+          "hash": "1b402f22c3dc848cbe807b4d5621185446c3215efecf66a400e5dbaf27bc1cce",
+          "submittedAt": 1798057470842,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 38
+        }
+      ]
     }
   }
 }
