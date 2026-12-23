@@ -1,0 +1,30 @@
+{
+  "problems": {
+    "0003-longest-substring-without-repeating-characters": {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-22_224656_295ms.py",
+          "lang": "python3",
+          "runtime": "295 ms",
+          "memory": "19.8 MB",
+          "runtimeBeats": 20.5,
+          "memoryBeats": 84.05,
+          "hash": "918f0f4954ae0e4358107e5d90910d003b08cce3e438bcbb684bee628985c7eb",
+          "submittedAt": 1798008416251,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 1
+        }
+      ]
+    }
+  }
+}
