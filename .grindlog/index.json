@@ -135,6 +135,34 @@
           "minutes": 93
         }
       ]
+    },
+    "1254-number-of-closed-islands": {
+      "frontendId": "1254",
+      "title": "Number of Closed Islands",
+      "slug": "number-of-closed-islands",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-24_144709_24ms.py",
+          "lang": "python3",
+          "runtime": "24 ms",
+          "memory": "21 MB",
+          "runtimeBeats": 12.16,
+          "memoryBeats": 7.76,
+          "hash": "ffaef0ad7e309796a5496cf99b8b48b7a3181f170aede3b4632251d435d8b991",
+          "submittedAt": 1798152429148,
+          "dailyDate": null,
+          "failedAttempts": 1,
+          "minutes": 20
+        }
+      ]
     }
   }
 }
