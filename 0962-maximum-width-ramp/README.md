@@ -36,3 +36,4 @@ Explanation: The maximum width ramp is achieved at (i, j) = (2, 9): nums[2] = 1 
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-24_122745_40ms.py](./2026-12-24_122745_40ms.py) | python3 | 40 ms (93.32%) | 28.1 MB (23.19%) | 2026-12-24 12:27 |
+| [2026-12-24_141801_86ms.py](./2026-12-24_141801_86ms.py) | python3 | 86 ms (12.24%) | 26.7 MB (75.51%) | 2026-12-24 14:18 |
