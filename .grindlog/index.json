@@ -68,6 +68,33 @@
           "minutes": 17
         }
       ]
+    },
+    "0032-longest-valid-parentheses": {
+      "frontendId": "32",
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "difficulty": "Hard",
+      "topics": [
+        "String",
+        "Dynamic Programming",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-24_111329_11ms.py",
+          "lang": "python3",
+          "runtime": "11 ms",
+          "memory": "20.4 MB",
+          "runtimeBeats": 52.74,
+          "memoryBeats": 44.64,
+          "hash": "367c997d54648685bf8e1a590a2c9a2c5cc71ff3cc0df01b47a4b722a294619a",
+          "submittedAt": 1798139609192,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
