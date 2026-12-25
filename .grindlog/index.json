@@ -163,6 +163,31 @@
           "minutes": 20
         }
       ]
+    },
+    "0319-bulb-switcher": {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "difficulty": "Medium",
+      "topics": [
+        "Math",
+        "Brainteaser"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-24_170420_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 81.18,
+          "hash": "12cad6b62849147f32b94128933a08cff7ef50a3c00a8c8319b5e2701cee74f3",
+          "submittedAt": 1798160660753,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 20
+        }
+      ]
     }
   }
 }
