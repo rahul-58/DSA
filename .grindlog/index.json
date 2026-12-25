@@ -228,6 +228,35 @@
           "minutes": 20
         }
       ]
+    },
+    "0987-vertical-order-traversal-of-a-binary-tree": {
+      "frontendId": "987",
+      "title": "Vertical Order Traversal of a Binary Tree",
+      "slug": "vertical-order-traversal-of-a-binary-tree",
+      "difficulty": "Hard",
+      "topics": [
+        "Hash Table",
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Sorting",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-25_114031_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.5 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 22.35,
+          "hash": "af181e0570a299dbe763173ff18dbcf3c87ddd3d7f5c1139f30489b01b9777b4",
+          "submittedAt": 1798227631176,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
