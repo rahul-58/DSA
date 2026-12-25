@@ -188,6 +188,33 @@
           "minutes": 20
         }
       ]
+    },
+    "0542-01-matrix": {
+      "frontendId": "542",
+      "title": "01 Matrix",
+      "slug": "01-matrix",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-24_174212_168ms.py",
+          "lang": "python3",
+          "runtime": "168 ms",
+          "memory": "22.3 MB",
+          "runtimeBeats": 18.11,
+          "memoryBeats": 50.73,
+          "hash": "b80870e33084795a61ce18ad74a2d1efdefc3fa218a1a08625376b9212f44b4a",
+          "submittedAt": 1798162932787,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 20
+        }
+      ]
     }
   }
 }
