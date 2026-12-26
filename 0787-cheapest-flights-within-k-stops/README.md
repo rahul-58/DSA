@@ -64,3 +64,4 @@ The optimal path with no stops from city 0 to 2 is marked in red and has cost 50
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-26_153108_14ms.py](./2026-12-26_153108_14ms.py) | python3 | 14 ms (55.56%) | 21.1 MB (23.48%) | 2026-12-26 15:31 |
+| [2026-12-26_154547_4ms.py](./2026-12-26_154547_4ms.py) | python3 | 4 ms (81.78%) | 20.4 MB (54.43%) | 2026-12-26 15:45 |
