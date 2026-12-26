@@ -296,6 +296,35 @@
           "minutes": 88
         }
       ]
+    },
+    "0787-cheapest-flights-within-k-stops": {
+      "frontendId": "787",
+      "title": "Cheapest Flights Within K Stops",
+      "slug": "cheapest-flights-within-k-stops",
+      "difficulty": "Medium",
+      "topics": [
+        "Dynamic Programming",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Graph Theory",
+        "Heap (Priority Queue)",
+        "Shortest Path"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-26_153108_14ms.py",
+          "lang": "python3",
+          "runtime": "14 ms",
+          "memory": "21.1 MB",
+          "runtimeBeats": 55.56,
+          "memoryBeats": 23.48,
+          "hash": "dabd060b2b5c11412f98af7ab7c0caaf30af0fcd2c108e5eca6d47502e09a431",
+          "submittedAt": 1798327868637,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 33
+        }
+      ]
     }
   }
 }
