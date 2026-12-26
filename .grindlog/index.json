@@ -257,6 +257,32 @@
           "minutes": null
         }
       ]
+    },
+    "0887-super-egg-drop": {
+      "frontendId": "887",
+      "title": "Super Egg Drop",
+      "slug": "super-egg-drop",
+      "difficulty": "Hard",
+      "topics": [
+        "Math",
+        "Binary Search",
+        "Dynamic Programming"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-25_191610_949ms.py",
+          "lang": "python3",
+          "runtime": "949 ms",
+          "memory": "67.1 MB",
+          "runtimeBeats": 15.04,
+          "memoryBeats": 5.01,
+          "hash": "a8081293ad5c04480df9a9ce7c680f70ce1ba8c1fab8b7fd2137d9258447d263",
+          "submittedAt": 1798254970747,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 66
+        }
+      ]
     }
   }
 }
