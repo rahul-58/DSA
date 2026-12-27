@@ -75,3 +75,4 @@ It can be shown that there are no other paths with a higher safeness factor.
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-26_172158_5977ms.py](./2026-12-26_172158_5977ms.py) | python3 | 5977 ms (6.97%) | 33.7 MB (60.48%) | 2026-12-26 17:21 |
+| [2026-12-26_172426_3721ms.py](./2026-12-26_172426_3721ms.py) | python3 | 3721 ms (36.46%) | 89 MB (5.09%) | 2026-12-26 17:24 |
