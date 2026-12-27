@@ -338,6 +338,38 @@
           "minutes": 14
         }
       ]
+    },
+    "0778-swim-in-rising-water": {
+      "frontendId": "778",
+      "title": "Swim in Rising Water",
+      "slug": "swim-in-rising-water",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Minimax",
+        "Heap (Priority Queue)",
+        "Matrix",
+        "Dijkstra's Algorithm"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-26_160707_37ms.py",
+          "lang": "python3",
+          "runtime": "37 ms",
+          "memory": "21.7 MB",
+          "runtimeBeats": 27,
+          "memoryBeats": 5.04,
+          "hash": "994253dd63f864e917f9e965caa669a72860f405238242c9d7db291477867649",
+          "submittedAt": 1798330027948,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 6
+        }
+      ]
     }
   }
 }
