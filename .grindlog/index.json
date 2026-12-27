@@ -396,6 +396,33 @@
           "minutes": 41
         }
       ]
+    },
+    "3842-toggle-light-bulbs": {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Simulation"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-26_165517_3ms.py",
+          "lang": "python3",
+          "runtime": "3 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 76.85,
+          "memoryBeats": 10.56,
+          "hash": "7ef35f587d13cbcce09b545d1c7abe233bbc5484887c6fdb9295e3150477a6b1",
+          "submittedAt": 1798332917235,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 4
+        }
+      ]
     }
   }
 }
