@@ -518,6 +518,34 @@
           "minutes": null
         }
       ]
+    },
+    "0200-number-of-islands": {
+      "frontendId": "200",
+      "title": "Number of Islands",
+      "slug": "number-of-islands",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_154900_243ms.py",
+          "lang": "python3",
+          "runtime": "243 ms",
+          "memory": "22 MB",
+          "runtimeBeats": 64.93,
+          "memoryBeats": 32.57,
+          "hash": "661c1018027ba0ff84111110f4ae85a77054fd99075556ad95793ee7baac0626",
+          "submittedAt": 1798415340621,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 3
+        }
+      ]
     }
   }
 }
