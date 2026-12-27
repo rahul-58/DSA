@@ -491,6 +491,33 @@
           "minutes": 6
         }
       ]
+    },
+    "0981-time-based-key-value-store": {
+      "frontendId": "981",
+      "title": "Time Based Key-Value Store",
+      "slug": "time-based-key-value-store",
+      "difficulty": "Medium",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Binary Search",
+        "Design"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_154454_215ms.py",
+          "lang": "python3",
+          "runtime": "215 ms",
+          "memory": "68.8 MB",
+          "runtimeBeats": 32.97,
+          "memoryBeats": 79.39,
+          "hash": "2ec59b09d57834eed9fdd265e51cfad5bf7565f8be9e74702ff61fe230039ccb",
+          "submittedAt": 1798415094043,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
