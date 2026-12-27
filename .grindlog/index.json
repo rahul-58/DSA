@@ -423,6 +423,35 @@
           "minutes": 4
         }
       ]
+    },
+    "2812-find-the-safest-path-in-a-grid": {
+      "frontendId": "2812",
+      "title": "Find the Safest Path in a Grid",
+      "slug": "find-the-safest-path-in-a-grid",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Heap (Priority Queue)",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-26_172158_5977ms.py",
+          "lang": "python3",
+          "runtime": "5977 ms",
+          "memory": "33.7 MB",
+          "runtimeBeats": 6.97,
+          "memoryBeats": 60.48,
+          "hash": "760fc74fe406759d8a1632331374e56846e414875e2b112e3851a28680a77409",
+          "submittedAt": 1798334518566,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 31
+        }
+      ]
     }
   }
 }
