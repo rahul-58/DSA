@@ -1100,6 +1100,32 @@
           "minutes": 9
         }
       ]
+    },
+    "0174-dungeon-game": {
+      "frontendId": "174",
+      "title": "Dungeon Game",
+      "slug": "dungeon-game",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_130127_3ms.py",
+          "lang": "python3",
+          "runtime": "3 ms",
+          "memory": "20.4 MB",
+          "runtimeBeats": 68.17,
+          "memoryBeats": 16.3,
+          "hash": "9151d8461e5670746fc7b1f47d820d9d5962e637070d48485a444641f8b5ef97",
+          "submittedAt": 1798491687136,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 48
+        }
+      ]
     }
   }
 }
