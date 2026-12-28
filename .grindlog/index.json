@@ -877,6 +877,34 @@
           "minutes": 12
         }
       ]
+    },
+    "0410-split-array-largest-sum": {
+      "frontendId": "410",
+      "title": "Split Array Largest Sum",
+      "slug": "split-array-largest-sum",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Greedy",
+        "Prefix Sum"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_195229_3ms.py",
+          "lang": "python3",
+          "runtime": "3 ms",
+          "memory": "19.3 MB",
+          "runtimeBeats": 35.16,
+          "memoryBeats": 43.6,
+          "hash": "0f8f9486134b3e286029dd60165eb4e884def4a5a3a292fb1c95ead4c9b1479f",
+          "submittedAt": 1798429949588,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 16
+        }
+      ]
     }
   }
 }
