@@ -731,6 +731,33 @@
           "minutes": 4
         }
       ]
+    },
+    "0630-course-schedule-iii": {
+      "frontendId": "630",
+      "title": "Course Schedule III",
+      "slug": "course-schedule-iii",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_182118_48ms.py",
+          "lang": "python3",
+          "runtime": "48 ms",
+          "memory": "23.2 MB",
+          "runtimeBeats": 63.5,
+          "memoryBeats": 73.49,
+          "hash": "664a5976d0dd408030f7df9ca555087c2b080d0e23fdd5609f8fec66e98b9181",
+          "submittedAt": 1798424478705,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 9
+        }
+      ]
     }
   }
 }
