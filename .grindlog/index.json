@@ -1166,6 +1166,34 @@
           "minutes": 7
         }
       ]
+    },
+    "0354-russian-doll-envelopes": {
+      "frontendId": "354",
+      "title": "Russian Doll Envelopes",
+      "slug": "russian-doll-envelopes",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Sorting",
+        "Longest Increasing Subsequence"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_151033_157ms.py",
+          "lang": "python3",
+          "runtime": "157 ms",
+          "memory": "54.9 MB",
+          "runtimeBeats": 33,
+          "memoryBeats": 45.55,
+          "hash": "24d54510a54c0a61ca6c06b8eefb4994d339aa42d534dc28cbd2c23c74686f6f",
+          "submittedAt": 1798499433874,
+          "dailyDate": null,
+          "failedAttempts": 1,
+          "minutes": 68
+        }
+      ]
     }
   }
 }
