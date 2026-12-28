@@ -905,6 +905,33 @@
           "minutes": 16
         }
       ]
+    },
+    "0416-partition-equal-subset-sum": {
+      "frontendId": "416",
+      "title": "Partition Equal Subset Sum",
+      "slug": "partition-equal-subset-sum",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Knapsack Problem",
+        "0-1 Knapsack"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_214418_663ms.py",
+          "lang": "python3",
+          "runtime": "663 ms",
+          "memory": "19.1 MB",
+          "runtimeBeats": 60.29,
+          "memoryBeats": 81.62,
+          "hash": "a2eccf77522a5884f502cedf0b3b8be6d768dfc5a364f3165bf03defb4a20a08",
+          "submittedAt": 1798436658603,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 124
+        }
+      ]
     }
   }
 }
