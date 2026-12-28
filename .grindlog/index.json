@@ -559,6 +559,32 @@
           "minutes": 4
         }
       ]
+    },
+    "0986-interval-list-intersections": {
+      "frontendId": "986",
+      "title": "Interval List Intersections",
+      "slug": "interval-list-intersections",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sweep Line"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_171916_4ms.py",
+          "lang": "python3",
+          "runtime": "4 ms",
+          "memory": "20.1 MB",
+          "runtimeBeats": 68.01,
+          "memoryBeats": 17.97,
+          "hash": "3b4c756860124450c72abf136a2528d121ec274c10c7f1ad80b0f72c10d74b64",
+          "submittedAt": 1798420756341,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
