@@ -758,6 +758,33 @@
           "minutes": 9
         }
       ]
+    },
+    "1462-course-schedule-iv": {
+      "frontendId": "1462",
+      "title": "Course Schedule IV",
+      "slug": "course-schedule-iv",
+      "difficulty": "Medium",
+      "topics": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Graph Theory",
+        "Topological Sort"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_182757_1ms.py",
+          "lang": "python3",
+          "runtime": "1 ms",
+          "memory": "19.1 MB",
+          "runtimeBeats": 94.16,
+          "memoryBeats": 95.06,
+          "hash": "3ba4a7d8f1c1a8fe45259b01edc5054c521944f5aa3c08cf13ce9a55ab758416",
+          "submittedAt": 1798424877561,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 12
+        }
+      ]
     }
   }
 }
