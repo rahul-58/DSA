@@ -932,6 +932,32 @@
           "minutes": 124
         }
       ]
+    },
+    "0048-rotate-image": {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Math",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_103036_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 6.21,
+          "hash": "ee5ae88dacdb103786c909f221e15db52371f65c1ea038c72c5739ab8aa16e0c",
+          "submittedAt": 1798482636363,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 7
+        }
+      ]
     }
   }
 }
