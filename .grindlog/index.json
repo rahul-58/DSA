@@ -691,6 +691,33 @@
           "minutes": 1
         }
       ]
+    },
+    "0210-course-schedule-ii": {
+      "frontendId": "210",
+      "title": "Course Schedule II",
+      "slug": "course-schedule-ii",
+      "difficulty": "Medium",
+      "topics": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Graph Theory",
+        "Topological Sort"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_181050_2ms.py",
+          "lang": "python3",
+          "runtime": "2 ms",
+          "memory": "20.2 MB",
+          "runtimeBeats": 89.98,
+          "memoryBeats": 86.22,
+          "hash": "0f1f2a258c7bb59b7d59d83e002cfe80a4ebc6b316b5ad624b4a788dc5ca3488",
+          "submittedAt": 1798423850683,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 3
+        }
+      ]
     }
   }
 }
