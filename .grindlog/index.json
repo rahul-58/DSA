@@ -1126,6 +1126,33 @@
           "minutes": 48
         }
       ]
+    },
+    "0300-longest-increasing-subsequence": {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Longest Increasing Subsequence"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_143708_3ms.py",
+          "lang": "python3",
+          "runtime": "3 ms",
+          "memory": "19.5 MB",
+          "runtimeBeats": 90.76,
+          "memoryBeats": 34.87,
+          "hash": "1aea5cc0dfa75a14f87461b036feeeffc973da901eafab4fdc2ea36587f76c00",
+          "submittedAt": 1798497428488,
+          "dailyDate": null,
+          "failedAttempts": 1,
+          "minutes": 29
+        }
+      ]
     }
   }
 }
