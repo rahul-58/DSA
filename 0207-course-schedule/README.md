@@ -49,3 +49,4 @@ To take course 1 you should have finished course 0, and to take course 0 you sho
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-27_175558_3ms.py](./2026-12-27_175558_3ms.py) | python3 | 3 ms (89.89%) | 20.4 MB (59.6%) | 2026-12-27 17:55 |
+| [2026-12-27_180723_7ms.py](./2026-12-27_180723_7ms.py) | python3 | 7 ms (32.5%) | 21.1 MB (28.72%) | 2026-12-27 18:07 |
