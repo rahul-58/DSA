@@ -798,6 +798,32 @@
           "minutes": 7
         }
       ]
+    },
+    "0128-longest-consecutive-sequence": {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_191636_67ms.py",
+          "lang": "python3",
+          "runtime": "67 ms",
+          "memory": "32.6 MB",
+          "runtimeBeats": 16.1,
+          "memoryBeats": 96.54,
+          "hash": "24d8c1bf7b36c2dc2e2e70f31013d140a132279c798a02936e271b9359ad9501",
+          "submittedAt": 1798427796378,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 2
+        }
+      ]
     }
   }
 }
