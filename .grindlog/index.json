@@ -1027,6 +1027,34 @@
           "minutes": 6
         }
       ]
+    },
+    "0079-word-search": {
+      "frontendId": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "String",
+        "Backtracking",
+        "Depth-First Search",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_113037_4741ms.py",
+          "lang": "python3",
+          "runtime": "4741 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 62.97,
+          "memoryBeats": 36.05,
+          "hash": "9ab137ed3e2c540739ac133e2812cb335aaa2e49cde1731bb397424a4edecad4",
+          "submittedAt": 1798486237191,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 16
+        }
+      ]
     }
   }
 }
