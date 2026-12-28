@@ -1055,6 +1055,38 @@
           "minutes": 16
         }
       ]
+    },
+    "0329-longest-increasing-path-in-a-matrix": {
+      "frontendId": "329",
+      "title": "Longest Increasing Path in a Matrix",
+      "slug": "longest-increasing-path-in-a-matrix",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Graph Theory",
+        "Topological Sort",
+        "Memoization",
+        "Matrix",
+        "Directed Acyclic Graph"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_115046_171ms.py",
+          "lang": "python3",
+          "runtime": "171 ms",
+          "memory": "36.3 MB",
+          "runtimeBeats": 18.77,
+          "memoryBeats": 29.27,
+          "hash": "f29d6d8de37153973464eaa9c37268c74a7204f8033d0617802cab4b00a52376",
+          "submittedAt": 1798487446782,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 31
+        }
+      ]
     }
   }
 }
