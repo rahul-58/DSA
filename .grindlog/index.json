@@ -610,6 +610,33 @@
           "minutes": 17
         }
       ]
+    },
+    "0417-pacific-atlantic-water-flow": {
+      "frontendId": "417",
+      "title": "Pacific Atlantic Water Flow",
+      "slug": "pacific-atlantic-water-flow",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_174659_27ms.py",
+          "lang": "python3",
+          "runtime": "27 ms",
+          "memory": "22 MB",
+          "runtimeBeats": 71.72,
+          "memoryBeats": 50.42,
+          "hash": "9ed0fe85ea53d40f3291b15eeec5f6852612410b2324106d3f8bf81fb7f0f6b0",
+          "submittedAt": 1798422419049,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 7
+        }
+      ]
     }
   }
 }
