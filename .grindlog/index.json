@@ -850,6 +850,33 @@
           "minutes": 5
         }
       ]
+    },
+    "1235-maximum-profit-in-job-scheduling": {
+      "frontendId": "1235",
+      "title": "Maximum Profit in Job Scheduling",
+      "slug": "maximum-profit-in-job-scheduling",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Sorting"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_193927_284ms.py",
+          "lang": "python3",
+          "runtime": "284 ms",
+          "memory": "32.6 MB",
+          "runtimeBeats": 26.45,
+          "memoryBeats": 94.52,
+          "hash": "08ea7c021e3168590ce05320cf9704c5e5b8b3df13ad13fc3b767400d554562c",
+          "submittedAt": 1798429167876,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 12
+        }
+      ]
     }
   }
 }
