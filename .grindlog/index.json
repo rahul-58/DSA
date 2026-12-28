@@ -585,6 +585,31 @@
           "minutes": null
         }
       ]
+    },
+    "3964-minimum-lights-to-illuminate-a-road": {
+      "frontendId": "3964",
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-27_173715_265ms.py",
+          "lang": "python3",
+          "runtime": "265 ms",
+          "memory": "31.1 MB",
+          "runtimeBeats": 58.03,
+          "memoryBeats": 84.82,
+          "hash": "8bd98523a1da70a56c8b78ef27fbb8233e1950c78892310617f4b31a7dc7da07",
+          "submittedAt": 1798421835071,
+          "dailyDate": "2026-12-28",
+          "failedAttempts": 0,
+          "minutes": 17
+        }
+      ]
     }
   }
 }
