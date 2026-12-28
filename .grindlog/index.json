@@ -971,6 +971,36 @@
           "minutes": 13
         }
       ]
+    },
+    "0721-accounts-merge": {
+      "frontendId": "721",
+      "title": "Accounts Merge",
+      "slug": "accounts-merge",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Sorting"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_105644_33ms.py",
+          "lang": "python3",
+          "runtime": "33 ms",
+          "memory": "23.4 MB",
+          "runtimeBeats": 56.67,
+          "memoryBeats": 35.07,
+          "hash": "b78c6ba2e56569a9b010bcf0eedf30940d3a99da2c4303e510d61cb14ecf5c91",
+          "submittedAt": 1798484204523,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 13
+        }
+      ]
     }
   }
 }
