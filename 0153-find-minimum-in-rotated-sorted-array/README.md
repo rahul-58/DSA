@@ -63,4 +63,4 @@ Can you think of an algorithm which has O(logN) search complexity?</details>
 
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
-| [2026-12-28_172051_0ms.py](./2026-12-28_172051_0ms.py) | python3 | 0 ms (100%) | 19.3 MB (31.61%) | 2026-12-28 17:20 |
+| [2026-12-28_172148_0ms.py](./2026-12-28_172148_0ms.py) | python3 | 0 ms (100%) | 19.1 MB (88.43%) | 2026-12-28 17:21 |
