@@ -2110,6 +2110,35 @@
           "minutes": 9
         }
       ]
+    },
+    "1382-balance-a-binary-search-tree": {
+      "frontendId": "1382",
+      "title": "Balance a Binary Search Tree",
+      "slug": "balance-a-binary-search-tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Divide and Conquer",
+        "Greedy",
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_151514_26ms.py",
+          "lang": "python3",
+          "runtime": "26 ms",
+          "memory": "26.2 MB",
+          "runtimeBeats": 82.56,
+          "memoryBeats": 56.48,
+          "hash": "277998aa60a761c877f43495d41379898eae5635121c52643253353cd73aa1d2",
+          "submittedAt": 1798586114047,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 9
+        }
+      ]
     }
   }
 }
