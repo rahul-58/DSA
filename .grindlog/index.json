@@ -2084,6 +2084,32 @@
           "minutes": 5
         }
       ]
+    },
+    "3417-zigzag-grid-traversal-with-skip": {
+      "frontendId": "3417",
+      "title": "Zigzag Grid Traversal With Skip",
+      "slug": "zigzag-grid-traversal-with-skip",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_145528_1ms.py",
+          "lang": "python3",
+          "runtime": "1 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 88.83,
+          "memoryBeats": 46.19,
+          "hash": "3929bc781d3134df26bfb6c2140396536c1255164d4d233d48a8fe56c48d910f",
+          "submittedAt": 1798584928652,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 9
+        }
+      ]
     }
   }
 }
