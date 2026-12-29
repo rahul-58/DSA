@@ -2053,6 +2053,37 @@
           "minutes": 3
         }
       ]
+    },
+    "1123-lowest-common-ancestor-of-deepest-leaves": {
+      "frontendId": "1123",
+      "title": "Lowest Common Ancestor of Deepest Leaves",
+      "slug": "lowest-common-ancestor-of-deepest-leaves",
+      "difficulty": "Medium",
+      "topics": [
+        "Hash Table",
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree",
+        "Binary Lifting",
+        "Lowest Common Ancestor",
+        "DP on Trees"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_144441_1ms.py",
+          "lang": "python3",
+          "runtime": "1 ms",
+          "memory": "19.6 MB",
+          "runtimeBeats": 83.36,
+          "memoryBeats": 11.57,
+          "hash": "2856df92b90148478b476ab2ae1c5f971869b132fbc6a113e302e146c7cf7c6d",
+          "submittedAt": 1798584281695,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 9
+        }
+      ]
     }
   }
 }
