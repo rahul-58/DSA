@@ -40,3 +40,4 @@ Given an integer array `nums` and an integer `k`, return *the* `k` *most frequen
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-28_213302_5ms.py](./2026-12-28_213302_5ms.py) | python3 | 5 ms (57.95%) | 22.7 MB (86.86%) | 2026-12-28 21:33 |
+| [2026-12-28_213708_4ms.py](./2026-12-28_213708_4ms.py) | python3 | 4 ms (77.12%) | 22.7 MB (71.56%) | 2026-12-28 21:37 |
