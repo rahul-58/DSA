@@ -1325,6 +1325,31 @@
           "minutes": null
         }
       ]
+    },
+    "0033-search-in-rotated-sorted-array": {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_171234_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.3 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 81.25,
+          "hash": "bf1f41d4fae89bd5a2e9b23d873dda64191b0ccc4e2356a51bce0100833dc4cf",
+          "submittedAt": 1798506754747,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
