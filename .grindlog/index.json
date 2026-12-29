@@ -1956,6 +1956,33 @@
           "minutes": 4
         }
       ]
+    },
+    "0208-implement-trie-prefix-tree": {
+      "frontendId": "208",
+      "title": "Implement Trie (Prefix Tree)",
+      "slug": "implement-trie-prefix-tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Design",
+        "Trie"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_120845_95ms.py",
+          "lang": "python3",
+          "runtime": "95 ms",
+          "memory": "36.9 MB",
+          "runtimeBeats": 5.79,
+          "memoryBeats": 9.6,
+          "hash": "7eaa9671c8de5c559bb823e15e2a0d09d21de53e3196fea8f53a57af1ab4598d",
+          "submittedAt": 1798574925196,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 7
+        }
+      ]
     }
   }
 }
