@@ -1582,6 +1582,33 @@
           "minutes": 7
         }
       ]
+    },
+    "0146-lru-cache": {
+      "frontendId": "146",
+      "title": "LRU Cache",
+      "slug": "lru-cache",
+      "difficulty": "Medium",
+      "topics": [
+        "Hash Table",
+        "Linked List",
+        "Design",
+        "Doubly-Linked List"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_180740_53ms.py",
+          "lang": "python3",
+          "runtime": "53 ms",
+          "memory": "29.4 MB",
+          "runtimeBeats": 52.54,
+          "memoryBeats": 17.35,
+          "hash": "b797787b6e352027ed754e09389c7a798950793da5cf8d40517e37d187aebe9a",
+          "submittedAt": 1798510060158,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 7
+        }
+      ]
     }
   }
 }
