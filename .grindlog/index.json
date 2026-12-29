@@ -1247,6 +1247,32 @@
           "minutes": 5
         }
       ]
+    },
+    "0560-subarray-sum-equals-k": {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_164345_30ms.py",
+          "lang": "python3",
+          "runtime": "30 ms",
+          "memory": "21.6 MB",
+          "runtimeBeats": 82.81,
+          "memoryBeats": 91.05,
+          "hash": "ec070249def47f7ed4babaa9234c4ec40a6bfa8f6a626e6acdcf095424d8d067",
+          "submittedAt": 1798505025539,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 10
+        }
+      ]
     }
   }
 }
