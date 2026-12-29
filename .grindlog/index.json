@@ -2192,6 +2192,33 @@
           "minutes": 3
         }
       ]
+    },
+    "0098-validate-binary-search-tree": {
+      "frontendId": "98",
+      "title": "Validate Binary Search Tree",
+      "slug": "validate-binary-search-tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_153204_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "21.1 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 20.55,
+          "hash": "246d6c05f1e2074f322a837f054dbb3712ff0465e23df63cc2ce69f89f09f627",
+          "submittedAt": 1798587124246,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 2
+        }
+      ]
     }
   }
 }
