@@ -2166,6 +2166,32 @@
           "minutes": 8
         }
       ]
+    },
+    "0701-insert-into-a-binary-search-tree": {
+      "frontendId": "701",
+      "title": "Insert into a Binary Search Tree",
+      "slug": "insert-into-a-binary-search-tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_153003_1ms.py",
+          "lang": "python3",
+          "runtime": "1 ms",
+          "memory": "20.9 MB",
+          "runtimeBeats": 80.57,
+          "memoryBeats": 90.75,
+          "hash": "2608ffa3c8f8d89daa71842c6b067948b65bd95c564db44da4630dd096dd49f0",
+          "submittedAt": 1798587003486,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 3
+        }
+      ]
     }
   }
 }
