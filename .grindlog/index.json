@@ -1451,6 +1451,30 @@
           "minutes": 2
         }
       ]
+    },
+    "0092-reverse-linked-list-ii": {
+      "frontendId": "92",
+      "title": "Reverse Linked List II",
+      "slug": "reverse-linked-list-ii",
+      "difficulty": "Medium",
+      "topics": [
+        "Linked List"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_174258_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.3 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 60.63,
+          "hash": "97d9dbd2ac68234c286fd041446487f7eb4d66c3a8345e2a90f47cbab385a5b3",
+          "submittedAt": 1798508578604,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 6
+        }
+      ]
     }
   }
 }
