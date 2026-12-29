@@ -1996,6 +1996,35 @@
           "minutes": 6
         }
       ]
+    },
+    "0235-lowest-common-ancestor-of-a-binary-search-tree": {
+      "frontendId": "235",
+      "title": "Lowest Common Ancestor of a Binary Search Tree",
+      "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree",
+        "Binary Lifting",
+        "Lowest Common Ancestor"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_143359_70ms.py",
+          "lang": "python3",
+          "runtime": "70 ms",
+          "memory": "21.7 MB",
+          "runtimeBeats": 31.82,
+          "memoryBeats": 88.05,
+          "hash": "f23eaa755bd2fcdb0a0dd998c0031293315059cf7b8bf7498ae3ac669fa6b455",
+          "submittedAt": 1798583639166,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 2
+        }
+      ]
     }
   }
 }
