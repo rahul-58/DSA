@@ -1375,6 +1375,31 @@
           "minutes": 7
         }
       ]
+    },
+    "0153-find-minimum-in-rotated-sorted-array": {
+      "frontendId": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_172051_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.3 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 31.61,
+          "hash": "f99d07500df54b6c7c034a0c492598cbea26e183478d74a0855114603940a6a4",
+          "submittedAt": 1798507251509,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 3
+        }
+      ]
     }
   }
 }
