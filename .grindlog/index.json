@@ -1836,6 +1836,33 @@
           "minutes": 6
         }
       ]
+    },
+    "0144-binary-tree-preorder-traversal": {
+      "frontendId": "144",
+      "title": "Binary Tree Preorder Traversal",
+      "slug": "binary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "topics": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_112835_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.2 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 28.64,
+          "hash": "cb389de7ea16dc07a6ed62ed753c39f0cb9f80eed2d6e2873405abdeebef5244",
+          "submittedAt": 1798572515621,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 6
+        }
+      ]
     }
   }
 }
