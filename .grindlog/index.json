@@ -1515,6 +1515,33 @@
           "minutes": 1
         }
       ]
+    },
+    "0142-linked-list-cycle-ii": {
+      "frontendId": "142",
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "difficulty": "Medium",
+      "topics": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_175027_51ms.py",
+          "lang": "python3",
+          "runtime": "51 ms",
+          "memory": "22.3 MB",
+          "runtimeBeats": 85.27,
+          "memoryBeats": 39.72,
+          "hash": "d764377880c1404a425acd52173eee87745be92337887d0c2cb3d10a846051b6",
+          "submittedAt": 1798509027463,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 3
+        }
+      ]
     }
   }
 }
