@@ -2054,10 +2054,10 @@
         }
       ]
     },
-    "1123-lowest-common-ancestor-of-deepest-leaves": {
-      "frontendId": "1123",
-      "title": "Lowest Common Ancestor of Deepest Leaves",
-      "slug": "lowest-common-ancestor-of-deepest-leaves",
+    "0865-smallest-subtree-with-all-the-deepest-nodes": {
+      "frontendId": "865",
+      "title": "Smallest Subtree with all the Deepest Nodes",
+      "slug": "smallest-subtree-with-all-the-deepest-nodes",
       "difficulty": "Medium",
       "topics": [
         "Hash Table",
@@ -2071,17 +2071,17 @@
       ],
       "solutions": [
         {
-          "file": "2026-12-29_144441_1ms.py",
+          "file": "2026-12-29_144530_0ms.py",
           "lang": "python3",
-          "runtime": "1 ms",
-          "memory": "19.6 MB",
-          "runtimeBeats": 83.36,
-          "memoryBeats": 11.57,
-          "hash": "2856df92b90148478b476ab2ae1c5f971869b132fbc6a113e302e146c7cf7c6d",
-          "submittedAt": 1798584281695,
+          "runtime": "0 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 16.27,
+          "hash": "8049bffaf46ea92a10c2113c34b7854baa41f46ea85e79ae422ba3a351574826",
+          "submittedAt": 1798584330276,
           "dailyDate": null,
           "failedAttempts": 0,
-          "minutes": 9
+          "minutes": 5
         }
       ]
     }
