@@ -1475,6 +1475,33 @@
           "minutes": 6
         }
       ]
+    },
+    "0141-linked-list-cycle": {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_174559_59ms.py",
+          "lang": "python3",
+          "runtime": "59 ms",
+          "memory": "23 MB",
+          "runtimeBeats": 27.79,
+          "memoryBeats": 5.58,
+          "hash": "ef3a709339ad0f184ae50df88f736ba6621b1faf203ce5d02e545d276dbb9145",
+          "submittedAt": 1798508759478,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 1
+        }
+      ]
     }
   }
 }
