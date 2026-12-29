@@ -1273,6 +1273,32 @@
           "minutes": 10
         }
       ]
+    },
+    "0076-minimum-window-substring": {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "difficulty": "Hard",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_170229_126ms.py",
+          "lang": "python3",
+          "runtime": "126 ms",
+          "memory": "19.6 MB",
+          "runtimeBeats": 31.86,
+          "memoryBeats": 69.76,
+          "hash": "c11f902ba9dd5d2eeb05d4c1ceb1b0130ed79490f4873a55f6f62dfc81a04f42",
+          "submittedAt": 1798506149831,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 306
+        }
+      ]
     }
   }
 }
