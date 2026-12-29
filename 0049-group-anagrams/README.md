@@ -43,3 +43,4 @@ Given an array of strings `strs`, group the anagrams together. You can return th
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-28_162606_10ms.py](./2026-12-28_162606_10ms.py) | python3 | 10 ms (97%) | 22 MB (55.61%) | 2026-12-28 16:26 |
+| [2026-12-28_163156_18ms.py](./2026-12-28_163156_18ms.py) | python3 | 18 ms (26.74%) | 24 MB (13.19%) | 2026-12-28 16:31 |
