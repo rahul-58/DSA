@@ -1542,6 +1542,33 @@
           "minutes": 3
         }
       ]
+    },
+    "0234-palindrome-linked-list": {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "difficulty": "Easy",
+      "topics": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_175249_27ms.py",
+          "lang": "python3",
+          "runtime": "27 ms",
+          "memory": "53.7 MB",
+          "runtimeBeats": 72.14,
+          "memoryBeats": 13.58,
+          "hash": "1d2db14a518a7c9e6c4151b9f4e89df2889ae7af96a77018cb7d55daf0b5eff7",
+          "submittedAt": 1798509169364,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 2
+        }
+      ]
     }
   }
 }
