@@ -1635,6 +1635,37 @@
           "minutes": 5
         }
       ]
+    },
+    "0347-top-k-frequent-elements": {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_213302_5ms.py",
+          "lang": "python3",
+          "runtime": "5 ms",
+          "memory": "22.7 MB",
+          "runtimeBeats": 57.95,
+          "memoryBeats": 86.86,
+          "hash": "3d13cf96f54967d292d83b67fd485d18f964734c1fef59639104edf1a5c364af",
+          "submittedAt": 1798522382334,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 2
+        }
+      ]
     }
   }
 }
