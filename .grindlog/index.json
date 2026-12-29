@@ -1757,6 +1757,32 @@
           "minutes": 6
         }
       ]
+    },
+    "0107-binary-tree-level-order-traversal-ii": {
+      "frontendId": "107",
+      "title": "Binary Tree Level Order Traversal II",
+      "slug": "binary-tree-level-order-traversal-ii",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_103641_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 33.99,
+          "hash": "daa2bda6f2e9a028e09e807a3ece56939fa2ab12e97b0ecad5568b241b7379ab",
+          "submittedAt": 1798569401027,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 5
+        }
+      ]
     }
   }
 }
