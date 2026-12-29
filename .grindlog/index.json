@@ -1207,6 +1207,33 @@
           "minutes": 4
         }
       ]
+    },
+    "0049-group-anagrams": {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_162606_10ms.py",
+          "lang": "python3",
+          "runtime": "10 ms",
+          "memory": "22 MB",
+          "runtimeBeats": 97,
+          "memoryBeats": 55.61,
+          "hash": "28db5b1e7f9519087583cce860678ed43fdf59e5b15ee5ccd981165160945767",
+          "submittedAt": 1798503966074,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 2
+        }
+      ]
     }
   }
 }
