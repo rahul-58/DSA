@@ -1796,6 +1796,33 @@
           "minutes": 4
         }
       ]
+    },
+    "0094-binary-tree-inorder-traversal": {
+      "frontendId": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "topics": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_111218_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.2 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 61.95,
+          "hash": "b8d63ea71d8ccfe74161c942b06650caf32ddd96e6167db61ab1a8622ef6688e",
+          "submittedAt": 1798571538124,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 5
+        }
+      ]
     }
   }
 }
