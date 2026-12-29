@@ -1876,6 +1876,33 @@
           "minutes": 3
         }
       ]
+    },
+    "0145-binary-tree-postorder-traversal": {
+      "frontendId": "145",
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "topics": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_113418_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.2 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 28.25,
+          "hash": "890210158d48acc63574f5acfb100710bbc0004a9ee879798afe47d4bcdff0f1",
+          "submittedAt": 1798572858889,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 2
+        }
+      ]
     }
   }
 }
