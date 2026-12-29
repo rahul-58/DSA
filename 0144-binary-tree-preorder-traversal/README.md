@@ -52,3 +52,4 @@ Given the `root` of a binary tree, return *the preorder traversal of its nodes' 
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-29_112835_0ms.py](./2026-12-29_112835_0ms.py) | python3 | 0 ms (100%) | 19.2 MB (28.64%) | 2026-12-29 11:28 |
+| [2026-12-29_113225_0ms.py](./2026-12-29_113225_0ms.py) | python3 | 0 ms (100%) | 19.2 MB (28.64%) | 2026-12-29 11:32 |
