@@ -1400,6 +1400,31 @@
           "minutes": 1
         }
       ]
+    },
+    "0206-reverse-linked-list": {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "difficulty": "Easy",
+      "topics": [
+        "Linked List",
+        "Recursion"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_172553_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "20.2 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 82.9,
+          "hash": "102d74967f4e50d1a87d421e9e5bae905797e21e32b56802dcc73aa40e1c672b",
+          "submittedAt": 1798507553310,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 8
+        }
+      ]
     }
   }
 }
