@@ -52,3 +52,4 @@ Given the `root` of a binary tree, return *the inorder traversal of its nodes' v
 | File | Language | Runtime | Memory | Submitted |
 |------|----------|---------|--------|-----------|
 | [2026-12-29_111218_0ms.py](./2026-12-29_111218_0ms.py) | python3 | 0 ms (100%) | 19.2 MB (61.95%) | 2026-12-29 11:12 |
+| [2026-12-29_111845_0ms.py](./2026-12-29_111845_0ms.py) | python3 | 0 ms (100%) | 19.2 MB (27.8%) | 2026-12-29 11:18 |
