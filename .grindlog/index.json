@@ -1718,6 +1718,32 @@
           "minutes": 6
         }
       ]
+    },
+    "0103-binary-tree-zigzag-level-order-traversal": {
+      "frontendId": "103",
+      "title": "Binary Tree Zigzag Level Order Traversal",
+      "slug": "binary-tree-zigzag-level-order-traversal",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-28_220035_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 15.27,
+          "hash": "696688310994b7183c9e99fceaa5729b60c45040603ad01e57975931ddad4840",
+          "submittedAt": 1798524035558,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 10
+        }
+      ]
     }
   }
 }
