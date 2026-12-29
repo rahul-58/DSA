@@ -1916,6 +1916,33 @@
           "minutes": 4
         }
       ]
+    },
+    "1161-maximum-level-sum-of-a-binary-tree": {
+      "frontendId": "1161",
+      "title": "Maximum Level Sum of a Binary Tree",
+      "slug": "maximum-level-sum-of-a-binary-tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_115619_19ms.py",
+          "lang": "python3",
+          "runtime": "19 ms",
+          "memory": "22.6 MB",
+          "runtimeBeats": 88.44,
+          "memoryBeats": 97.99,
+          "hash": "edc8926095fb519a6782e0d37978388d5bd501975b57247f5d6759ba93f75453",
+          "submittedAt": 1798574179716,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 1
+        }
+      ]
     }
   }
 }
