@@ -2356,6 +2356,33 @@
           "minutes": 9
         }
       ]
+    },
+    "2053-kth-distinct-string-in-an-array": {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_173134_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.4 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 41.13,
+          "hash": "afadf4afe26c2754bcd96d75922d7fde4a51a24ea753ef282a1667945df9c5a6",
+          "submittedAt": 1798594294888,
+          "dailyDate": "2026-12-30",
+          "failedAttempts": 0,
+          "minutes": 3
+        }
+      ]
     }
   }
 }
