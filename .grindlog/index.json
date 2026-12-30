@@ -2219,6 +2219,33 @@
           "minutes": 2
         }
       ]
+    },
+    "0099-recover-binary-search-tree": {
+      "frontendId": "99",
+      "title": "Recover Binary Search Tree",
+      "slug": "recover-binary-search-tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_161838_7ms.py",
+          "lang": "python3",
+          "runtime": "7 ms",
+          "memory": "20.3 MB",
+          "runtimeBeats": 17.9,
+          "memoryBeats": 16,
+          "hash": "99f1fa64df25b26a89ec49046f83d51df69ad6cfa5c7d6a69ac5dbfc9822c1f8",
+          "submittedAt": 1798589918309,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 7
+        }
+      ]
     }
   }
 }
