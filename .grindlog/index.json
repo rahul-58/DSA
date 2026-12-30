@@ -2383,6 +2383,37 @@
           "minutes": 3
         }
       ]
+    },
+    "0315-count-of-smaller-numbers-after-self": {
+      "frontendId": "315",
+      "title": "Count of Smaller Numbers After Self",
+      "slug": "count-of-smaller-numbers-after-self",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer",
+        "Binary Indexed Tree",
+        "Segment Tree",
+        "Merge Sort",
+        "Ordered Set",
+        "Treap"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_182007_661ms.py",
+          "lang": "python3",
+          "runtime": "661 ms",
+          "memory": "37.6 MB",
+          "runtimeBeats": 75.57,
+          "memoryBeats": 62.34,
+          "hash": "8604c312d28f3ca26347f4ac2392969f6fddcb97e9aed799d131621cd9937409",
+          "submittedAt": 1798597207736,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
