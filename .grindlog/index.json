@@ -2259,6 +2259,35 @@
           "minutes": 9
         }
       ]
+    },
+    "0173-binary-search-tree-iterator": {
+      "frontendId": "173",
+      "title": "Binary Search Tree Iterator",
+      "slug": "binary-search-tree-iterator",
+      "difficulty": "Medium",
+      "topics": [
+        "Stack",
+        "Tree",
+        "Design",
+        "Binary Search Tree",
+        "Binary Tree",
+        "Iterator"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-29_163249_17ms.py",
+          "lang": "python3",
+          "runtime": "17 ms",
+          "memory": "25.4 MB",
+          "runtimeBeats": 84.79,
+          "memoryBeats": 82.9,
+          "hash": "f96a79d1fa0a516b7046e408af59aaea684cefa19192e7be362e29b12bbfa664",
+          "submittedAt": 1798590769125,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 3
+        }
+      ]
     }
   }
 }
