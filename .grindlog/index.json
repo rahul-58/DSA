@@ -2612,6 +2612,31 @@
           "minutes": 5
         }
       ]
+    },
+    "0198-house-robber": {
+      "frontendId": "198",
+      "title": "House Robber",
+      "slug": "house-robber",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-30_185722_0ms.py",
+          "lang": "python3",
+          "runtime": "0 ms",
+          "memory": "19.2 MB",
+          "runtimeBeats": 100,
+          "memoryBeats": 27.24,
+          "hash": "dc60968ca0b52ddcc2773e1be4651138d65e7251550f0190d2a726ef441bea02",
+          "submittedAt": 1798685842984,
+          "dailyDate": null,
+          "failedAttempts": 1,
+          "minutes": null
+        }
+      ]
     }
   }
 }
