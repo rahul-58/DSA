@@ -2478,6 +2478,33 @@
           "minutes": 16
         }
       ]
+    },
+    "0127-word-ladder": {
+      "frontendId": "127",
+      "title": "Word Ladder",
+      "slug": "word-ladder",
+      "difficulty": "Hard",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Breadth-First Search",
+        "Bidirectional Search"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-30_171725_293ms.py",
+          "lang": "python3",
+          "runtime": "293 ms",
+          "memory": "20.6 MB",
+          "runtimeBeats": 44.81,
+          "memoryBeats": 39.61,
+          "hash": "da0e0d5c1287a6d0d65ae2eecba61db30985beac40bb02ed872ee220150b7be2",
+          "submittedAt": 1798679845885,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 4
+        }
+      ]
     }
   }
 }
