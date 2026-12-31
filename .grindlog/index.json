@@ -2571,6 +2571,34 @@
           "minutes": 1
         }
       ]
+    },
+    "0212-word-search-ii": {
+      "frontendId": "212",
+      "title": "Word Search II",
+      "slug": "word-search-ii",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "String",
+        "Backtracking",
+        "Trie",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-30_181918_6635ms.py",
+          "lang": "python3",
+          "runtime": "6635 ms",
+          "memory": "22.1 MB",
+          "runtimeBeats": 15.92,
+          "memoryBeats": 5.77,
+          "hash": "ad0c4837df6eacbbfeda6d7d7ba22bb3e863b45c23456a23a3c5dc16ca73a502",
+          "submittedAt": 1798683558328,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
