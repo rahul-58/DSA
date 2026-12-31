@@ -2427,6 +2427,30 @@
           "minutes": 205
         }
       ]
+    },
+    "1791-find-center-of-star-graph": {
+      "frontendId": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "difficulty": "Easy",
+      "topics": [
+        "Graph Theory"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-30_164407_50ms.py",
+          "lang": "python3",
+          "runtime": "50 ms",
+          "memory": "53.2 MB",
+          "runtimeBeats": 19.33,
+          "memoryBeats": 8.54,
+          "hash": "1eb5c992fcb7a1d70b321cc30a1fd87fabee8c868091dfac5dc74da5a583a7bc",
+          "submittedAt": 1798677847901,
+          "dailyDate": "2026-12-31",
+          "failedAttempts": 0,
+          "minutes": 7
+        }
+      ]
     }
   }
 }
