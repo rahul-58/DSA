@@ -2451,6 +2451,33 @@
           "minutes": 7
         }
       ]
+    },
+    "0211-design-add-and-search-words-data-structure": {
+      "frontendId": "211",
+      "title": "Design Add and Search Words Data Structure",
+      "slug": "design-add-and-search-words-data-structure",
+      "difficulty": "Medium",
+      "topics": [
+        "String",
+        "Depth-First Search",
+        "Design",
+        "Trie"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-30_170507_1044ms.py",
+          "lang": "python3",
+          "runtime": "1044 ms",
+          "memory": "67.6 MB",
+          "runtimeBeats": 75.02,
+          "memoryBeats": 62.51,
+          "hash": "083492bc7e8f306f7a0907be9be0109fb3d8dafcee4dd9edfdd12544928d05fe",
+          "submittedAt": 1798679107222,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 16
+        }
+      ]
     }
   }
 }
