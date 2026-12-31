@@ -2650,6 +2650,34 @@
           "minutes": 5
         }
       ]
+    },
+    "0322-coin-change": {
+      "frontendId": "322",
+      "title": "Coin Change",
+      "slug": "coin-change",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Breadth-First Search",
+        "Knapsack Problem",
+        "Complete Knapsack"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-30_190942_480ms.py",
+          "lang": "python3",
+          "runtime": "480 ms",
+          "memory": "19.7 MB",
+          "runtimeBeats": 63.33,
+          "memoryBeats": 33.06,
+          "hash": "a78a02bfa48c9ffc3c2f90dd5492d400b7d4b50f54665738bf747e9de36c1067",
+          "submittedAt": 1798686582110,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
