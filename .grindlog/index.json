@@ -2703,6 +2703,31 @@
           "minutes": null
         }
       ]
+    },
+    "0278-first-bad-version": {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "difficulty": "Easy",
+      "topics": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "solutions": [
+        {
+          "file": "2026-12-31_181940_42ms.py",
+          "lang": "python3",
+          "runtime": "42 ms",
+          "memory": "19.3 MB",
+          "runtimeBeats": 89.17,
+          "memoryBeats": 5.27,
+          "hash": "89e9847b47c8531d68891c5f70792f29cd2f09dd51ed8adaa2d26bb88a9e5b66",
+          "submittedAt": 1798769980056,
+          "dailyDate": "2027-01-01",
+          "failedAttempts": 0,
+          "minutes": 9
+        }
+      ]
     }
   }
 }
