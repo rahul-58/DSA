@@ -2769,6 +2769,37 @@
           "minutes": 2
         }
       ]
+    },
+    "1631-path-with-minimum-effort": {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Heap (Priority Queue)",
+        "Matrix",
+        "Dijkstra's Algorithm"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_154009_1077ms.py",
+          "lang": "python3",
+          "runtime": "1077 ms",
+          "memory": "23.2 MB",
+          "runtimeBeats": 11.34,
+          "memoryBeats": 8.47,
+          "hash": "26e9e3a5c51a59a82c166975ff259558505962a9a9b347ef7fbc79736cc0c1a6",
+          "submittedAt": 1798846809129,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": null
+        }
+      ]
     }
   }
 }
