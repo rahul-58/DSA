@@ -2728,6 +2728,34 @@
           "minutes": 9
         }
       ]
+    },
+    "0695-max-area-of-island": {
+      "frontendId": "695",
+      "title": "Max Area of Island",
+      "slug": "max-area-of-island",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_135515_17ms.py",
+          "lang": "python3",
+          "runtime": "17 ms",
+          "memory": "20.4 MB",
+          "runtimeBeats": 80.65,
+          "memoryBeats": 52.63,
+          "hash": "d37dff5560da2dd794ef7e8105e93d0f2e56daedb7e81859a106259cfb65a3bb",
+          "submittedAt": 1798840515694,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 5
+        }
+      ]
     }
   }
 }
