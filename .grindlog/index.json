@@ -2826,6 +2826,33 @@
           "minutes": 15
         }
       ]
+    },
+    "1162-as-far-from-land-as-possible": {
+      "frontendId": "1162",
+      "title": "As Far from Land as Possible",
+      "slug": "as-far-from-land-as-possible",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_162245_123ms.py",
+          "lang": "python3",
+          "runtime": "123 ms",
+          "memory": "20.4 MB",
+          "runtimeBeats": 55.66,
+          "memoryBeats": 31.89,
+          "hash": "955b7fb269d57521e229a74d092c63fe5738afc461a58c7e608918301251e9ad",
+          "submittedAt": 1798849365216,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 37
+        }
+      ]
     }
   }
 }
