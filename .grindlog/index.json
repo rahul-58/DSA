@@ -2970,6 +2970,32 @@
           "minutes": 81
         }
       ]
+    },
+    "1218-longest-arithmetic-subsequence-of-given-difference": {
+      "frontendId": "1218",
+      "title": "Longest Arithmetic Subsequence of Given Difference",
+      "slug": "longest-arithmetic-subsequence-of-given-difference",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Dynamic Programming"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_220245_70ms.py",
+          "lang": "python3",
+          "runtime": "70 ms",
+          "memory": "31.9 MB",
+          "runtimeBeats": 48.05,
+          "memoryBeats": 19.91,
+          "hash": "778e8d9008246aad327f899bfd694ca62c4934ab0b33a2108709bf5e7357c47e",
+          "submittedAt": 1798869765896,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 46
+        }
+      ]
     }
   }
 }
