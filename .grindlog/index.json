@@ -2853,6 +2853,31 @@
           "minutes": 37
         }
       ]
+    },
+    "1796-second-largest-digit-in-a-string": {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_163653_3ms.py",
+          "lang": "python3",
+          "runtime": "3 ms",
+          "memory": "19.5 MB",
+          "runtimeBeats": 61.28,
+          "memoryBeats": 17.16,
+          "hash": "fede327299c2a7e99ba234ae94388f3913c4381e95f579d9c795c1306a4ee4dc",
+          "submittedAt": 1798850213263,
+          "dailyDate": "2027-01-02",
+          "failedAttempts": 0,
+          "minutes": 8
+        }
+      ]
     }
   }
 }
