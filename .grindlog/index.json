@@ -2904,6 +2904,34 @@
           "minutes": 47
         }
       ]
+    },
+    "0023-merge-k-sorted-lists": {
+      "frontendId": "23",
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "topics": [
+        "Linked List",
+        "Divide and Conquer",
+        "Heap (Priority Queue)",
+        "Merge Sort",
+        "Tournament Sort"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_190429_7ms.py",
+          "lang": "python3",
+          "runtime": "7 ms",
+          "memory": "23.8 MB",
+          "runtimeBeats": 95.21,
+          "memoryBeats": 6.28,
+          "hash": "dc59febe35a1f91bec967210bd0434da928d6eeb7c959547c46e7e22ae307bba",
+          "submittedAt": 1798859069855,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 188
+        }
+      ]
     }
   }
 }
