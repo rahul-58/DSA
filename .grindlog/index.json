@@ -2945,6 +2945,31 @@
           "minutes": 3
         }
       ]
+    },
+    "1760-minimum-limit-of-balls-in-a-bag": {
+      "frontendId": "1760",
+      "title": "Minimum Limit of Balls in a Bag",
+      "slug": "minimum-limit-of-balls-in-a-bag",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_210258_629ms.py",
+          "lang": "python3",
+          "runtime": "629 ms",
+          "memory": "30.3 MB",
+          "runtimeBeats": 73.49,
+          "memoryBeats": 48.99,
+          "hash": "662bcd9d1cc6236e08e5a24747242ecf72a3f9179a61132eb65fc32e3a9be83b",
+          "submittedAt": 1798866178764,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 81
+        }
+      ]
     }
   }
 }
