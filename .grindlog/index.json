@@ -2878,6 +2878,32 @@
           "minutes": 8
         }
       ]
+    },
+    "1944-number-of-visible-people-in-a-queue": {
+      "frontendId": "1944",
+      "title": "Number of Visible People in a Queue",
+      "slug": "number-of-visible-people-in-a-queue",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "solutions": [
+        {
+          "file": "2027-01-01_184825_104ms.py",
+          "lang": "python3",
+          "runtime": "104 ms",
+          "memory": "34.5 MB",
+          "runtimeBeats": 12.44,
+          "memoryBeats": 7.85,
+          "hash": "b9b6086e129b6f0ba1b631410c7c32cb3c46b066725ef4aaa91cf791260843ae",
+          "submittedAt": 1798858105271,
+          "dailyDate": null,
+          "failedAttempts": 0,
+          "minutes": 47
+        }
+      ]
     }
   }
 }
